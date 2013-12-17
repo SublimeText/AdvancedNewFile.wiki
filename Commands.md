@@ -7,7 +7,7 @@
 * Command - `advanced_new_file_move_at`
     * Description - This command is used to when creating files from a specified directory. For example, this would be used when using ANF to create a file from a side bar context menu.
     * Required Arguments:
-        * `dirs` - List of strings representing the directories to create a new file. The first entry in the list is used as the `initial_string` when running `advanced_new_file_new`.
+        * `dirs` - List of strings representing the directories to create a new file. The first entry in the list is used as the `initial_path` when running `advanced_new_file_new`.
 
 
 ## Move File
