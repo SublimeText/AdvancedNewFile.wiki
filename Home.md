@@ -1,1 +1,3 @@
-Welcome to the Sublime-AdvancedNewFile wiki!
+* [[Commands|Commands]]
+* [[Key Bindings|Key Bindings]]
+* [[Menu Entries|Menu Entries]]
