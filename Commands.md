@@ -39,3 +39,9 @@
     * Description - This command is used when copying a file where the file location is already known. For example, this command can be used to move a file through a side bar context menu entry.
     * Required Arguments:
         * `files` - List of strings representing the paths of files. The first entry is used to run `advanced_new_file_copy`.
+
+## Cut to File
+* Command - `advanced_new_file_cut_to_file`
+    * Description - This command will cut the highlighted region to the specified file. If the specified file already exists, a new line will be appended and the highlighted content. 
+    * Optional Arguments:
+        * `is_python` - When set to true, any newly created directories will be generated with `__init__.py` files. Default values is false.
