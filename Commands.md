@@ -4,7 +4,7 @@
     * Optional Arguments:
         * `is_python` - When set to true, any newly created directories will be generated with `__init__.py` files. Default values is false.
         * `initial_path` - String containing the initial content for the ANF input panel. Default value is `None`.
-* Command - `advanced_new_file_move_at`
+* Command - `advanced_new_file_new_at`
     * Description - This command is used to when creating files from a specified directory. For example, this would be used when using ANF to create a file from a side bar context menu.
     * Required Arguments:
         * `dirs` - List of strings representing the directories to create a new file. The first entry in the list is used as the `initial_path` when running `advanced_new_file_new`.
